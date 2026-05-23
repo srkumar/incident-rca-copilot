@@ -1,0 +1,129 @@
+
+==================================================
+Incident ID: INC001
+==================================================
+
+PROMPT:
+
+Analyze this incident:
+
+A phased no-downtime migration activity was being executed jointly with operator teams. Initial VMN migrations completed successfully. During migration of some VMNs, MO requests stopped reaching the platform after cutover. Investigation revealed that post-migration cache refresh was missed at operator end. Since MO requests never reached the platform, they were not forwarded further to enterprise clients.
+
+Write:
+1. Incident Summary
+2. Flow Breakdown
+3. Probable Root Cause
+4. Business Impact
+5. Recommendations
+
+Keep it concise, professional, and practical.
+
+
+RCA OUTPUT:
+
+Incident Summary:
+Operational issue observed during production activity.
+
+Flow Breakdown:
+A phased no-downtime migration activity was being executed jointly with operator teams. Initial VMN migrations completed successfully. During migration of some VMNs, MO requests stopped reaching the platform after cutover. Investigation revealed that post-migration cache refresh was missed at operator end. Since MO requests never reached the platform, they were not forwarded further to enterprise clients.
+
+Probable Root Cause:
+Possible routing, migration, callback, or operator-side processing issue.
+
+Business Impact:
+Traffic flow and downstream processing were impacted for affected requests.
+
+Recommendations:
+- Validate post-migration configuration
+- Add automated sanity checks
+- Monitor callback flow continuously
+- Introduce rollback validation checkpoints
+
+
+
+
+==================================================
+Incident ID: INC002
+==================================================
+
+PROMPT:
+
+Analyze this incident:
+
+Sudden increase in DLT failures observed for enterprise traffic during business hours.
+
+Write:
+1. Incident Summary
+2. Flow Breakdown
+3. Probable Root Cause
+4. Business Impact
+5. Recommendations
+
+Keep it concise, professional, and practical.
+
+
+RCA OUTPUT:
+
+Incident Summary:
+Operational issue observed during production activity.
+
+Flow Breakdown:
+Sudden increase in DLT failures observed for enterprise traffic during business hours.
+
+Probable Root Cause:
+Possible routing, migration, callback, or operator-side processing issue.
+
+Business Impact:
+Traffic flow and downstream processing were impacted for affected requests.
+
+Recommendations:
+- Validate post-migration configuration
+- Add automated sanity checks
+- Monitor callback flow continuously
+- Introduce rollback validation checkpoints
+
+
+
+
+==================================================
+Incident ID: INC003
+==================================================
+
+PROMPT:
+
+Analyze this incident:
+
+Operator-side callback delay caused pending DLR backlog for OTP traffic.
+
+Write:
+1. Incident Summary
+2. Flow Breakdown
+3. Probable Root Cause
+4. Business Impact
+5. Recommendations
+
+Keep it concise, professional, and practical.
+
+
+RCA OUTPUT:
+
+Incident Summary:
+Operational issue observed during production activity.
+
+Flow Breakdown:
+Operator-side callback delay caused pending DLR backlog for OTP traffic.
+
+Probable Root Cause:
+Possible routing, migration, callback, or operator-side processing issue.
+
+Business Impact:
+Traffic flow and downstream processing were impacted for affected requests.
+
+Recommendations:
+- Validate post-migration configuration
+- Add automated sanity checks
+- Monitor callback flow continuously
+- Introduce rollback validation checkpoints
+
+
+

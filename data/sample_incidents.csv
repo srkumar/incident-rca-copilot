@@ -1,0 +1,4 @@
+incident_id,incident_text
+INC001,"A phased no-downtime migration activity was being executed jointly with operator teams. Initial VMN migrations completed successfully. During migration of some VMNs, MO requests stopped reaching the platform after cutover. Investigation revealed that post-migration cache refresh was missed at operator end. Since MO requests never reached the platform, they were not forwarded further to enterprise clients."
+INC002,Sudden increase in DLT failures observed for enterprise traffic during business hours.
+INC003,Operator-side callback delay caused pending DLR backlog for OTP traffic.
